@@ -1,0 +1,101 @@
+.post-card {
+  height: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  border-color: var(--border-color);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    border-color 0.2s;
+}
+
+.post-card-link {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.post-card-link:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.post-card-link:focus-visible {
+  outline: none;
+}
+
+.post-card-link:focus-visible .post-card {
+  border-color: var(--link-color);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--link-color) 28%, transparent);
+}
+
+.post-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--link-color);
+  box-shadow: var(--shadow-hover);
+}
+
+.post-card-cover {
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--bg-soft);
+}
+
+.post-card-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.post-card:hover .post-card-cover img {
+  transform: scale(1.04);
+}
+
+.post-card-cover-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 42px;
+  background: linear-gradient(135deg, var(--bg-subtle), var(--bg-soft));
+}
+
+.post-card-meta {
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.meta-divider {
+  margin: 0 4px;
+  color: var(--divider-color);
+}
+
+.post-card-title {
+  margin: 0 0 10px !important;
+  font-size: 18px !important;
+  line-height: 1.5;
+}
+
+.post-card-title a {
+  color: var(--text-primary);
+  transition: color 0.2s;
+}
+
+.post-card-title a:hover {
+  color: var(--link-color);
+}
+
+.post-card-summary {
+  margin-bottom: 16px !important;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.post-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}

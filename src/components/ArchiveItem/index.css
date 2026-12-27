@@ -1,0 +1,42 @@
+.archive-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 12px 4px;
+  border-bottom: 1px dashed var(--border-color);
+}
+
+.archive-item:last-child {
+  border-bottom: none;
+}
+
+.archive-item-date {
+  flex-shrink: 0;
+  width: 48px;
+  padding-top: 2px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.archive-item-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.archive-item-title {
+  color: var(--text-primary);
+  font-size: 15px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.archive-item-title:hover {
+  color: var(--link-color);
+}
+
+.archive-item-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+}

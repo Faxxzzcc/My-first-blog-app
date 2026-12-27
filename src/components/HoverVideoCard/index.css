@@ -1,0 +1,22 @@
+.home-video-card {
+  overflow: hidden;
+  background: transparent;
+}
+
+.home-video-card .ant-card-body {
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+}
+
+.home-video-card .home-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: transparent;
+}
+
+.home-video-audio {
+  display: none;
+}

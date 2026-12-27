@@ -1,0 +1,19 @@
+.write-post-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.write-post-card {
+  border-radius: 16px;
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-md);
+}
+
+.write-post-title {
+  margin: 0 0 8px !important;
+}
+
+.write-post-desc {
+  margin-bottom: 24px !important;
+  font-size: 14px;
+}

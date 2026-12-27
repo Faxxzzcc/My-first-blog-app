@@ -1,0 +1,183 @@
+:root {
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', Roboto, Helvetica, Arial, sans-serif;
+  color: #1f2937;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+  --bg-layout: #f5f7fb;
+  --bg-container: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f8fafc;
+  --bg-soft: #eef2f7;
+  --border-color: #eef0f4;
+  --border-strong: #e2e8f0;
+  --divider-color: #d1d5db;
+  --text-primary: #1f2937;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --text-body: #374151;
+  --link-color: #3b82f6;
+  --link-hover: #2563eb;
+  --accent-color: #6366f1;
+  --accent-strong: #4338ca;
+  --active-lyric-bg: rgba(99, 102, 241, 0.12);
+  --intro-card-bg: linear-gradient(145deg, #eff6ff 0%, #f5f3ff 100%);
+  --intro-card-border: #dbeafe;
+  --music-card-bg: linear-gradient(140deg, #f0f7ff 0%, #f5f3ff 100%);
+  --music-card-border: #dbeafe;
+  --floating-bg: rgba(255, 255, 255, 0.94);
+  --floating-border: rgba(191, 219, 254, 0.9);
+  --focus-ring: #93c5fd;
+  --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.05);
+  --shadow-hover: 0 12px 28px rgba(15, 23, 42, 0.08);
+  --scroll-thumb: rgba(99, 102, 241, 0.3);
+  --glass-bg: color-mix(in srgb, var(--bg-container) 38%, transparent);
+  --glass-bg-strong: color-mix(in srgb, var(--bg-container) 58%, transparent);
+  --glass-border: color-mix(in srgb, var(--border-strong) 78%, transparent);
+  --glass-blur: 16px;
+  --site-background: url('/site-background.jpg');
+  --home-text-halo: 0 1px 2px rgba(255, 255, 255, 0.95), 0 0 10px rgba(255, 255, 255, 0.75);
+  --site-overlay: linear-gradient(
+    180deg,
+    rgba(245, 247, 251, 0.66) 0%,
+    rgba(245, 247, 251, 0.36) 38%,
+    rgba(245, 247, 251, 0.5) 100%
+  );
+}
+
+:root[data-theme='dark'] {
+  color: #e5e7eb;
+  background: #0b1120;
+  color-scheme: dark;
+  --bg-layout: #0b1120;
+  --bg-container: #111827;
+  --bg-elevated: #172033;
+  --bg-subtle: #172033;
+  --bg-soft: #1f2937;
+  --border-color: #263248;
+  --border-strong: #334155;
+  --divider-color: #4b5563;
+  --text-primary: #e5e7eb;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-body: #cbd5e1;
+  --link-color: #60a5fa;
+  --link-hover: #93c5fd;
+  --accent-color: #a5b4fc;
+  --accent-strong: #c7d2fe;
+  --active-lyric-bg: rgba(129, 140, 248, 0.18);
+  --intro-card-bg: linear-gradient(145deg, #13213b 0%, #1f1938 100%);
+  --intro-card-border: #2b3b5c;
+  --music-card-bg: linear-gradient(140deg, #111d33 0%, #1a1730 100%);
+  --music-card-border: #2b3b5c;
+  --floating-bg: rgba(17, 24, 39, 0.94);
+  --floating-border: rgba(71, 85, 105, 0.8);
+  --focus-ring: #60a5fa;
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.5);
+  --scroll-thumb: rgba(165, 180, 252, 0.28);
+  --glass-bg: color-mix(in srgb, var(--bg-container) 44%, transparent);
+  --glass-bg-strong: color-mix(in srgb, var(--bg-container) 64%, transparent);
+  --home-text-halo: 0 1px 2px rgba(11, 17, 32, 0.95), 0 0 12px rgba(11, 17, 32, 0.8);
+  --site-overlay: linear-gradient(
+    180deg,
+    rgba(11, 17, 32, 0.6) 0%,
+    rgba(11, 17, 32, 0.26) 38%,
+    rgba(11, 17, 32, 0.44) 100%
+  );
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  background: var(--bg-layout);
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-layout);
+  color: var(--text-primary);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* 背景放在固定层中，并用大视口高度避免移动端滚动/地址栏变化时重算位置 */
+.site-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  min-height: 100lvh;
+  z-index: 0;
+  background-color: var(--bg-layout);
+  background-image: var(--site-overlay), var(--site-background);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  pointer-events: none;
+}
+
+/* 所有 Ant Design 卡片统一使用半透明毛玻璃效果，让背景从卡片下方透出 */
+body .ant-card.ant-card {
+  background: var(--glass-bg);
+  border-color: var(--glass-border);
+  color: var(--text-primary);
+  backdrop-filter: blur(var(--glass-blur)) saturate(130%);
+}
+
+body .ant-card.ant-card .ant-card-head,
+body .ant-card.ant-card .ant-card-actions {
+  background: transparent;
+  border-color: var(--glass-border);
+}
+
+.not-found-page .ant-result-title,
+.not-found-page .ant-result-subtitle {
+  text-shadow: 0 2px 18px var(--bg-layout), 0 1px 2px var(--bg-layout);
+}
+
+a {
+  text-decoration: none;
+}
+
+/* 给所有按钮增加鼠标跟随的渐变光斑交互 */
+button:not(:disabled) {
+  position: relative;
+  isolation: isolate;
+}
+
+button:not(:disabled)::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: radial-gradient(
+    circle 120px at var(--btn-glow-x, 50%) var(--btn-glow-y, 50%),
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(56, 189, 248, 0.34) 24%,
+    rgba(79, 110, 247, 0.28) 48%,
+    rgba(124, 92, 255, 0.16) 70%,
+    transparent 100%
+  );
+  opacity: var(--btn-glow-opacity, 0);
+  transition: opacity 0.16s ease;
+  pointer-events: none;
+}

@@ -1,0 +1,39 @@
+.avatar-uploader {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--bg-subtle);
+}
+
+.avatar-uploader-preview {
+  flex-shrink: 0;
+  border: 3px solid var(--bg-container);
+  box-shadow: var(--shadow-sm);
+}
+
+.avatar-uploader-controls {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.avatar-uploader-controls .ant-typography {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 480px) {
+  .avatar-uploader {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .avatar-uploader-controls {
+    width: 100%;
+  }
+}

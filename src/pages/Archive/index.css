@@ -1,0 +1,97 @@
+.archive-page {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.archive-header {
+  margin-bottom: 20px;
+  padding: 16px 22px;
+  border: 1px solid var(--glass-border);
+  border-radius: 14px;
+  background: var(--glass-bg-strong);
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(var(--glass-blur)) saturate(130%);
+}
+
+.archive-title {
+  margin: 0 0 8px !important;
+}
+
+.archive-desc {
+  margin: 0 !important;
+  font-size: 14px;
+}
+
+.archive-stats {
+  margin-bottom: 20px;
+}
+
+.archive-stat-card {
+  border-radius: 14px;
+  border-color: var(--border-color);
+  height: 100%;
+}
+
+.archive-stat-card .ant-statistic-content {
+  font-size: 26px;
+}
+
+.archive-chart-card {
+  margin-bottom: 20px;
+  border-radius: 14px;
+  border-color: var(--border-color);
+}
+
+.archive-chart {
+  width: 100%;
+}
+
+.archive-chart .recharts-text {
+  font-size: 12px;
+  fill: var(--text-muted);
+}
+
+.archive-years {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.archive-year-card {
+  border-radius: 14px;
+  border-color: var(--border-color);
+}
+
+.archive-year-card .ant-timeline {
+  margin-top: 8px;
+}
+
+.archive-month-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.archive-month-label {
+  font-size: 15px;
+}
+
+.archive-month-count {
+  font-size: 12px;
+}
+
+.archive-month-list {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 640px) {
+  .archive-page {
+    padding: 0 2px;
+  }
+
+  .archive-stat-card .ant-statistic-content {
+    font-size: 21px;
+  }
+}

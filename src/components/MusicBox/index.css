@@ -1,0 +1,240 @@
+.home-music-card {
+  overflow: hidden;
+}
+
+.music-box-audio {
+  display: none;
+}
+
+.home-music-card .ant-card-body {
+  height: 100%;
+  padding: 18px;
+  overflow: hidden;
+}
+
+.music-box {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+  min-width: 0;
+}
+
+.music-box-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+}
+
+.music-box-disc {
+  display: flex;
+  flex: 0 0 46px;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  color: #ffffff;
+  font-size: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #60a5fa, #8b5cf6);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.25);
+}
+
+.music-box.is-playing .music-box-disc {
+  animation: music-box-spin 3s linear infinite;
+}
+
+.music-box-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  line-height: 1.35;
+}
+
+.music-box-title {
+  color: var(--accent-color);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.music-box-name {
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.music-box-artist {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.music-box-actions {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 2px;
+  padding-top: 2px;
+}
+
+.music-box-actions .music-box-next.ant-btn {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  color: var(--text-secondary);
+}
+
+.music-box-actions .music-box-next.ant-btn:hover {
+  color: var(--accent-color);
+}
+
+.music-box-actions .music-box-toggle.ant-btn {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  padding: 0;
+}
+
+.music-box-lyrics {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  padding-top: 12px;
+  border-top: 1px dashed var(--music-card-border);
+}
+
+.music-box-lyrics-title {
+  flex-shrink: 0;
+  margin-bottom: 6px;
+  color: var(--accent-color);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.music-box-lyrics-body {
+  flex: 1;
+  min-height: 0;
+  padding-right: 4px;
+  overflow-y: auto;
+  scrollbar-color: var(--scroll-thumb) transparent;
+  scrollbar-width: thin;
+}
+
+.music-box-lyrics-body:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.music-box-lyric-line {
+  margin: 0;
+  padding: 3px 4px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.85;
+  text-align: center;
+  overflow-wrap: anywhere;
+  border-radius: 8px;
+  opacity: 0.8;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.music-box-lyric-line.is-active {
+  color: var(--accent-strong);
+  font-weight: 700;
+  background: var(--active-lyric-bg);
+  opacity: 1;
+  transform: scale(1.03);
+}
+
+.music-box-lyrics-empty {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+@keyframes music-box-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 992px) {
+  .home-music-card .ant-card-body {
+    padding: 14px;
+  }
+
+  .music-box {
+    gap: 10px;
+  }
+
+  .music-box-disc {
+    flex-basis: 40px;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .music-box-name {
+    font-size: 15px;
+  }
+
+  .music-box-lyric-line {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .home-music-card .ant-card-body {
+    padding: 12px;
+  }
+
+  .music-box-header {
+    gap: 8px;
+  }
+
+  .music-box-disc {
+    flex-basis: 32px;
+    width: 32px;
+    height: 32px;
+    font-size: 15px;
+  }
+
+  .music-box-name {
+    font-size: 14px;
+  }
+
+  .music-box-artist {
+    font-size: 11px;
+  }
+
+  .music-box-lyrics {
+    padding-top: 8px;
+  }
+
+  .music-box-lyric-line {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .music-box-actions .music-box-toggle.ant-btn {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+  }
+}
