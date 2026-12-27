@@ -144,7 +144,7 @@
 
 - [x] README 与课程设计报告
 - [x] 项目部署与线上验证
-- [ ] 源仓库 clone 地址（需初始化 Git 仓库并推送）
+- [x] 源仓库 clone 地址：https://github.com/Faxxzzcc/My-first-blog-app.git
 - [ ] 任务书、答辩记录表（按学校模板填写）
 - 报告文件：`我的博客-React课程设计报告.docx`（同名 PDF 可直接打印）
 
